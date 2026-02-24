@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Amazon Clone - Home</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+/* BODY */
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to bottom,#f3f3f3,#e6eef7);
+}
+
+/* NAVBAR */
+.navbar{
+background:#131921;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+flex-wrap:wrap;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+/* HERO */
+.hero{
+height:420px;
+background:
+linear-gradient(rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero button{
+padding:12px 25px;
+background:#ffd814;
+border:none;
+font-size:18px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* CATEGORY */
+.categories{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:40px;
+}
+
+.cat{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+transition:.3s;
+}
+
+.cat:hover{
+transform:translateY(-8px);
+}
+
+/* PRODUCTS */
+.products{
+padding: 40px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+transition:.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.card img{
+width:100%;
+height:200px;
+border-radius:8px;
+}
+
+button{
+background:#ffd814;
+border:none;
+padding:10px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* FEATURES */
+.features{
+background:white;
+padding:40px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature{
+text-align:center;
+}
+
+/* FOOTER */
+.footer{
+background:#232f3e;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{
+font-size:28px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<h2>Amazon Clone</h2>
+
+<div>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<div>
+<h1>Welcome to Amazon Clone</h1>
+<p>Shop Everything You Need Online</p>
+<button>Shop Now</button>
+</div>
+</div>
+
+<!-- CATEGORIES -->
+<div class="categories">
+
+<div class="cat">Mobiles</div>
+<div class="cat">Electronics</div>
+<div class="cat">Fashion</div>
+<div class="cat">Home Appliances</div>
+
+</div>
+
+<!-- PRODUCTS -->
+<div class="products">
+
+<h2>Today's Deals</h2>
+
+<div class="product-grid">
+
+<div class="card">
+<img src="https://tse3.mm.bing.net/th/id/OIP.v59j9merJKsqv4iF4BxVMwHaE3?pid=Api&P=0&h=180">
+<h3>Laptop</h3>
+<p>₹55,000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.WGOZNjuNIvkVixSj9rQBcAHaIs?pid=Api&P=0&h=180">
+<h3>Smart Watch</h3>
+<p>₹3,499</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://tse2.mm.bing.net/th/id/OIP.JA8YTHyXaMNDHgjabg-7EAHaIO?pid=Api&P=0&h=180">
+<h3>Headphones</h3>
+<p>₹1,299</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="card">
+<img src="https://tse1.mm.bing.net/th/id/OIP.Dz-g55rDJAAQ3IiWIybZdQHaHa?pid=Api&P=0&h=180">
+<h3>Shoes</h3>
+<p>₹2,199</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+
+<div class="feature">
+<h3>🚚 Fast Delivery</h3>
+<p>Quick and reliable shipping service.</p>
+</div>
+
+<div class="feature">
+<h3>🔒 Secure Payment</h3>
+<p>Safe and trusted payment system.</p>
+</div>
+
+<div class="feature">
+<h3>⭐ Best Quality</h3>
+<p>Top-rated products at best prices.</p>
+</div>
+
+<div class="feature">
+<h3>📞 24/7 Support</h3>
+<p>Customer support anytime.</p>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>© 2026 Amazon Clone | Online Shopping Platform</p>
+</div>
+
+</body>
+</html>

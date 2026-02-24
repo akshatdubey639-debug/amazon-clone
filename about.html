@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Us - Amazon Clone</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+/* BODY */
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to bottom,#f3f3f3,#e3ecf5);
+}
+
+/* NAVBAR */
+.navbar{
+background:#131921;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+flex-wrap:wrap;
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin:10px;
+font-weight:bold;
+}
+
+/* HERO */
+.hero{
+height:350px;
+background:
+linear-gradient(rgba(0,0,0,0.6),
+rgba(0,0,0,0.6)),
+url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+/* CONTAINER */
+.container{
+width:85%;
+margin:auto;
+padding:40px 0;
+}
+
+/* SECTION */
+.section{
+background:white;
+margin:25px 0;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+line-height:1.8;
+}
+
+/* FEATURES */
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.feature-box{
+background:#f7f7f7;
+padding:20px;
+border-radius:8px;
+text-align:center;
+transition:0.3s;
+}
+
+.feature-box:hover{
+transform:translateY(-8px);
+}
+
+/* TEAM */
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.member{
+background:#f7f7f7;
+padding:20px;
+text-align:center;
+border-radius:10px;
+}
+
+.member img{
+width:100%;
+height:180px;
+border-radius:10px;
+}
+
+/* FOOTER */
+.footer{
+background:#232f3e;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+.hero h1{
+font-size:28px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+<h2>Amazon Clone</h2>
+
+<div>
+<a href="home.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+<h1>About Our Company</h1>
+</div>
+
+<div class="container">
+
+<!-- STORY -->
+<div class="section">
+<h2>Who We Are</h2>
+<p>
+Amazon Clone is a modern e-commerce web project designed to
+simulate real-world online shopping platforms. Inspired by global
+online marketplaces, this platform demonstrates how large-scale
+shopping websites operate using modern web technologies.
+</p>
+
+<p>
+Our goal is to create a seamless digital shopping environment
+where users can browse products, explore categories, and enjoy
+a smooth online experience similar to professional platforms.
+</p>
+</div>
+
+<!-- MISSION -->
+<div class="section">
+<h2>Our Mission</h2>
+<p>
+Our mission is to deliver a fast, secure, and user-friendly
+online shopping interface while learning advanced frontend
+development concepts such as responsive design, UI/UX layout,
+and interactive web components.
+</p>
+</div>
+
+<!-- VISION -->
+<div class="section">
+<h2>Our Vision</h2>
+<p>
+We aim to build scalable e-commerce systems capable of handling
+real-time users and dynamic product management. This project
+represents the foundation of future full-stack and AI-powered
+shopping applications.
+</p>
+</div>
+
+<!-- FEATURES -->
+<div class="section">
+<h2>Why Choose Us</h2>
+
+<div class="features">
+
+<div class="feature-box">
+<h3>Fast Delivery</h3>
+<p>Optimized interface ensures smooth browsing experience.</p>
+</div>
+
+<div class="feature-box">
+<h3>Secure Shopping</h3>
+<p>Designed with modern UI practices for trusted interaction.</p>
+</div>
+
+<div class="feature-box">
+<h3>Modern Design</h3>
+<p>Responsive layouts suitable for mobile and desktop.</p>
+</div>
+
+<div class="feature-box">
+<h3>User Friendly</h3>
+<p>Simple navigation and clean shopping experience.</p>
+</div>
+
+</div>
+</div>
+
+<!-- TEAM -->
+<div class="section">
+<h2>Our Team</h2>
+
+<div class="team">
+
+<div class="member">
+<img src="https://tse3.mm.bing.net/th/id/OIP.MosBzpixDgaJbpZ2Q-qhqgHaD8?pid=Api&P=0&h=180">
+<h3>Sanat kumar</h3>
+<p>Frontend Developer</p>
+</div>
+
+<div class="member">
+<img src="https://tse1.mm.bing.net/th/id/OIP.5R-Jw1ul60IZOdbx4BE-JAHaDe?pid=Api&P=0&h=180">
+<h3>UI Designer</h3>
+<p>Website Design Expert</p>
+</div>
+
+<div class="member">
+<img src="https://tse2.mm.bing.net/th/id/OIP.Yyy3k1S3E80qkD5e7yJc_wHaEK?pid=Api&P=0&h=180">
+<h3>Project Manager</h3>
+<p>System Planning & Execution</p>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>© 2026 Amazon Clone | Designed for Educational Purpose</p>
+</div>
+
+</body>
+</html>
